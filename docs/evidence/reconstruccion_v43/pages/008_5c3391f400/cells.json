@@ -1,0 +1,12 @@
+{
+  "id": "Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg",
+  "source": "Filipino_Grade1_Braille",
+  "split": "diagnostic",
+  "width": 640,
+  "height": 640,
+  "lines": [],
+  "reference_nonblank": [
+    32,
+    25
+  ]
+}

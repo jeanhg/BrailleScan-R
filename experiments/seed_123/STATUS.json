@@ -1,0 +1,6 @@
+{
+  "status": "PARTIAL",
+  "epochs": 8,
+  "planned_epochs": 20,
+  "metric_source": "last_logged_epoch_not_best_checkpoint"
+}

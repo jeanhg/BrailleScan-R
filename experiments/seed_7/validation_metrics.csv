@@ -1,0 +1,2 @@
+﻿subset,scope,views,originals,boxes,supported_masks,precision,recall,mAP50,mAP50_95
+val,synthetic_development_validation,1920,64,17278,63,0.9927386713612569,0.9935526027351241,0.9990178620867436,0.9912095415709808

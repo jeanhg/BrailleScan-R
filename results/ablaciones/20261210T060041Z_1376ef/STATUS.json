@@ -1,0 +1,19 @@
+{
+  "status": "DEVELOPMENT_ABLATIONS_COMPLETE",
+  "dataset_id": "20261209T173121Z_3750c5",
+  "scope": "synthetic",
+  "device": "cpu",
+  "weights_sha256": "2e35afb8ada027ba47c7cda465b3e1036c1df1bedaa5707aad6005af0c4dd49e",
+  "physical_weights_sha256": null,
+  "images": 64,
+  "ready_for_final_evaluation": false,
+  "limitations": [
+    "Datos de desarrollo previamente expuestos; no test independiente.",
+    "Perfil físico: piloto v4.1, cinco recortes conocidos, sin CER/WER ni IC físico.",
+    "Tiempo registrado sólo de inferencia y proyección, reutilizado en variantes de reconstrucción.",
+    "Sin preprocesamiento no aplica: perfil original no usa autocontraste.",
+    "Sin riesgo no aplica: no existe estimador calibrado actual.",
+    "Bootstrap pareado por grupos sintéticos, no por capturas; IC exploratorios.",
+    "Implementación Python, no medición Android."
+  ]
+}

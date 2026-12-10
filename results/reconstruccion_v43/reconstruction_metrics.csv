@@ -1,0 +1,4 @@
+﻿source,originals,groups,reference_cells,predicted_cells,mask_edits,mask_error_rate,spanish_CER,spanish_WER
+Filipino_Grade1_Braille,5,5,8,3,8,1.0,,
+Sintetico_Espanol_v4,60,10,8124,8126,2,0.0002461841457410143,0.00032278889606197545,0.0012121212121212121
+Sintetico_Patrones_v41,4,2,756,762,9,0.011904761904761904,,

@@ -1,0 +1,54 @@
+{
+  "status": "RECONSTRUCTION_DEVELOPMENT_COMPLETE",
+  "dataset_id": "20261209T173121Z_3750c5",
+  "weights_sha256": "2e35afb8ada027ba47c7cda465b3e1036c1df1bedaa5707aad6005af0c4dd49e",
+  "pages": 69,
+  "confidence": 0.25,
+  "nms_iou": 0.45,
+  "ready_for_final_evaluation": false,
+  "ready_for_risk": false,
+  "ready_for_publication": false,
+  "limitations": [
+    "Sólo desarrollo; datos previamente expuestos al piloto.",
+    "64 sintéticos y 5 recortes físicos; no evalúa generalización física.",
+    "Orden y espacios estimados; sin corrección lingüística ni calibración.",
+    "CER/WER sólo sobre textos sintéticos; patrones físicos sin referencias textuales.",
+    "Las capturas sintéticas comparten documentos; métricas por captura, no muestras independientes.",
+    "Decodificador limitado al alfabeto y signos básicos del generador; no conformidad braille integral."
+  ],
+  "metrics": [
+    {
+      "source": "Filipino_Grade1_Braille",
+      "originals": 5,
+      "groups": 5,
+      "reference_cells": 8,
+      "predicted_cells": 3,
+      "mask_edits": 8,
+      "mask_error_rate": 1.0,
+      "spanish_CER": null,
+      "spanish_WER": null
+    },
+    {
+      "source": "Sintetico_Espanol_v4",
+      "originals": 60,
+      "groups": 10,
+      "reference_cells": 8124,
+      "predicted_cells": 8126,
+      "mask_edits": 2,
+      "mask_error_rate": 0.0002461841457410143,
+      "spanish_CER": 0.00032278889606197545,
+      "spanish_WER": 0.0012121212121212121
+    },
+    {
+      "source": "Sintetico_Patrones_v41",
+      "originals": 4,
+      "groups": 2,
+      "reference_cells": 756,
+      "predicted_cells": 762,
+      "mask_edits": 9,
+      "mask_error_rate": 0.011904761904761904,
+      "spanish_CER": null,
+      "spanish_WER": null
+    }
+  ]
+}

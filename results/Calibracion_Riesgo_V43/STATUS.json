@@ -1,0 +1,19 @@
+{
+  "status": "EXPLORATORY_COMPLETE",
+  "pages": 64,
+  "groups": 12,
+  "positive_pages": 0,
+  "weights_sha256": "2e35afb8ada027ba47c7cda465b3e1036c1df1bedaa5707aad6005af0c4dd49e",
+  "device": "cpu",
+  "threshold": 0.05,
+  "auroc_defined": false,
+  "scope": "development_only",
+  "bootstrap": "fixed out-of-group predictions, cluster resampling",
+  "limitations": [
+    "Datos sintéticos previamente expuestos",
+    "No calibración independiente",
+    "Confianza media proxy de riesgo",
+    "IC condicionales, 12 grupos",
+    "Ajuste de prevalencia si falta una clase"
+  ]
+}

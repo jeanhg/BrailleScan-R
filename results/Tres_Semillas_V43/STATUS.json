@@ -1,0 +1,15 @@
+{
+  "status": "PARTIAL_CONSOLIDATION",
+  "dataset_id": "20261209T173121Z_3750c5",
+  "arm": "mixto",
+  "seeds": [
+    42,
+    7
+  ],
+  "partial_seeds": [
+    123
+  ],
+  "reference_seed": 42,
+  "scope": "synthetic_development_validation",
+  "note": "F1 calculado a partir de precision y recall medios; no es F1 macro por clase. Desviaci\u00f3n muestral, no IC poblacional."
+}

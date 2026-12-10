@@ -1,0 +1,201 @@
+﻿model,scale,preprocess,confidence,case,id,reference,predicted,TP,FP,FN,localized,mask_edits,exact_sequence,reference_masks,predicted_masks
+desarrollo_v43,1.0,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,1.0,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,0,1,1,0,1,0,61,50
+desarrollo_v43,1.0,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,1,0,1,3,0,3,0,27 19 10,32
+desarrollo_v43,1.0,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,1.0,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,0,1,1,0,1,0,11,32
+desarrollo_v43,1.0,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,1.0,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,3,0,3,1,0,3,0,61,50 50 32
+desarrollo_v43,1.0,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,2,1,1,2,2,0,27 19 10,19 32 10
+desarrollo_v43,1.0,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,1.0,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,3,0,3,1,0,3,0,11,32 30 32
+desarrollo_v43,1.0,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,1.0,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,1.0,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,1.0,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,1.0,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,0,1,1,0,1,0,11,32
+desarrollo_v43,1.0,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,1.0,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,1.0,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,2,0,2,3,0,3,0,27 19 10,50 29
+desarrollo_v43,1.0,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,1,0,1,2,0,1,0,32 25,32
+desarrollo_v43,1.0,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,3,0,3,1,0,3,0,11,32 30 32
+desarrollo_v43,0.75,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.75,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.75,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+desarrollo_v43,0.75,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.75,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.75,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.75,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,0,1,1,0,1,0,61,50
+desarrollo_v43,0.75,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+desarrollo_v43,0.75,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.75,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,0,1,1,0,0,1,11,11
+desarrollo_v43,0.75,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.75,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.75,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.75,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.75,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.75,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,0,1,1,0,1,0,15,59
+desarrollo_v43,0.75,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.75,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,4,0,4,3,0,4,0,27 19 10,50 37 44 44
+desarrollo_v43,0.75,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.75,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,3,0,3,1,0,2,0,11,11 1 1
+desarrollo_v43,0.5,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.5,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.5,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+desarrollo_v43,0.5,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.5,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+desarrollo_v43,0.5,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+desarrollo_v43,0.5,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+desarrollo_v43,0.5,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+desarrollo_v43,0.5,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.5,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+desarrollo_v43,0.5,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.5,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.5,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.5,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.5,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+desarrollo_v43,0.5,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.5,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.5,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,4,0,4,3,0,4,0,27 19 10,50 50 50 62
+desarrollo_v43,0.5,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.5,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+desarrollo_v43,0.25,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.25,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,0,1,1,0,1,0,61,50
+desarrollo_v43,0.25,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.25,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.25,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.25,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.25,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,0,1,1,0,1,0,61,50
+desarrollo_v43,0.25,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.25,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.25,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.25,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.25,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.25,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.25,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.25,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.25,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.25,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.25,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,1,0,1,3,0,3,0,27 19 10,61
+desarrollo_v43,0.25,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.25,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.125,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.125,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.125,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.125,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.125,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.125,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.125,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.125,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.125,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.125,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.125,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.125,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.125,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+desarrollo_v43,0.125,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.125,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+desarrollo_v43,0.125,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+desarrollo_v43,0.125,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+desarrollo_v43,0.125,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,1,0,1,3,0,2,0,27 19 10,27
+desarrollo_v43,0.125,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+desarrollo_v43,0.125,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,1.0,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,1.0,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,1.0,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,1.0,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,1.0,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,1.0,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,1.0,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,1.0,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,1.0,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,1.0,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,1.0,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,1.0,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,1.0,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,1.0,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,1.0,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,1.0,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,1.0,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,1.0,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,1.0,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,1.0,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.75,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.75,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.75,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.75,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.75,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.75,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.75,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.75,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.75,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.75,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.75,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.75,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.75,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.75,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.75,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.75,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.75,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.75,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.75,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.75,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.5,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.5,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.5,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.5,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.5,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.5,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.5,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.5,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.5,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.5,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.5,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+piloto_v41,0.5,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.5,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.5,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.5,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.5,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.5,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.5,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,3,3,0,0,3,0,1,27 19 10,27 19 10
+piloto_v41,0.5,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.5,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,1,1,0,0,1,0,1,11,11
+piloto_v41,0.25,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.25,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.25,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.25,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.25,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.25,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,1,0,0,1,0,1,15,15
+piloto_v41,0.25,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.25,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.25,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.25,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.25,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+piloto_v41,0.25,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.25,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.25,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.25,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.25,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+piloto_v41,0.25,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,1,1,0,0,1,0,1,61,61
+piloto_v41,0.25,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.25,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,2,2,0,0,2,0,1,32 25,32 25
+piloto_v41,0.25,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.125,original,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+piloto_v41,0.125,original,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+piloto_v41,0.125,original,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.125,original,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+piloto_v41,0.125,original,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.125,original,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,0,0,0,1,0,1,0,15,
+piloto_v41,0.125,original,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+piloto_v41,0.125,original,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.125,original,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+piloto_v41,0.125,original,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.125,autocontrast,0.25,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,0,1,1,0,1,0,15,32
+piloto_v41,0.125,autocontrast,0.25,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+piloto_v41,0.125,autocontrast,0.25,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.125,autocontrast,0.25,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+piloto_v41,0.125,autocontrast,0.25,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,
+piloto_v41,0.125,autocontrast,0.1,1,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/400-p_jpg.rf.7e4a682cd157bf05393a011f555951a1.jpg,1,1,0,1,1,0,1,0,15,32
+piloto_v41,0.125,autocontrast,0.1,2,Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg,1,0,0,0,1,0,1,0,61,
+piloto_v41,0.125,autocontrast,0.1,3,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg,3,0,0,0,3,0,3,0,27 19 10,
+piloto_v41,0.125,autocontrast,0.1,4,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/428-D_jpg.rf.4120987d1f547738c25e23fcff9ad430.jpg,2,0,0,0,2,0,2,0,32 25,
+piloto_v41,0.125,autocontrast,0.1,5,Filipino_Grade1_Braille/grade1_dataset_updated/train/images/631-f_jpg.rf.2f8bd275c367ab8e226ab03f3b9b42c2.jpg,1,0,0,0,1,0,1,0,11,

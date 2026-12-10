@@ -1,0 +1,28 @@
+{
+  "id": "Filipino_Grade1_Braille/grade1_dataset_updated/train/images/274_jpg.rf.2726f767e41df667128019f52af1efec.jpg",
+  "source": "Filipino_Grade1_Braille",
+  "split": "diagnostic",
+  "width": 640,
+  "height": 640,
+  "lines": [
+    [
+      {
+        "box": [
+          0.6835231781005859,
+          0.44164586067199707,
+          0.7849572896957397,
+          0.573672890663147
+        ],
+        "mask": 32,
+        "confidence": 0.4946748912334442,
+        "view": 0,
+        "alternative_masks": []
+      }
+    ]
+  ],
+  "reference_nonblank": [
+    27,
+    19,
+    10
+  ]
+}

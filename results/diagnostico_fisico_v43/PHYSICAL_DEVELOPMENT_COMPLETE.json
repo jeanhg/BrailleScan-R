@@ -1,0 +1,61 @@
+{
+  "status": "PHYSICAL_DEVELOPMENT_COMPLETE",
+  "phase5_run": "20261209T225255Z_a09442",
+  "dataset_id": "20261209T173121Z_3750c5",
+  "experiments": 40,
+  "crops": 5,
+  "reference_cells": 8,
+  "baseline_reproduced": true,
+  "baseline": {
+    "model": "desarrollo_v43",
+    "scale": 1.0,
+    "preprocess": "original",
+    "confidence": 0.25,
+    "images": 5,
+    "reference": 8,
+    "predicted": 3,
+    "TP": 0,
+    "FP": 3,
+    "FN": 8,
+    "localized": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "mask_edits": 8,
+    "mask_error_rate": 1.0,
+    "exact_sequences": 0
+  },
+  "exploratory_candidate": {
+    "model": "piloto_v41",
+    "scale": 1.0,
+    "preprocess": "original",
+    "confidence": 0.25,
+    "images": 5,
+    "reference": 8,
+    "predicted": 8,
+    "TP": 8,
+    "FP": 0,
+    "FN": 0,
+    "localized": 8,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "mask_edits": 0,
+    "mask_error_rate": 0.0,
+    "exact_sequences": 5
+  },
+  "improved_on_diagnostic_only": true,
+  "weights_sha256": {
+    "piloto_v41": "ffaf6dfb0b2a30e4802013b386a27b55b3fd3b6de685dfca8d489f001f6e6264",
+    "desarrollo_v43": "2e35afb8ada027ba47c7cda465b3e1036c1df1bedaa5707aad6005af0c4dd49e"
+  },
+  "ready_for_final_evaluation": false,
+  "ready_for_risk": false,
+  "ready_for_publication": false,
+  "limitations": [
+    "Configuración seleccionada sobre los mismos cinco recortes; no es validación independiente.",
+    "No demuestra generalización a páginas físicas ni a otros dispositivos.",
+    "No estima riesgo calibrado ni permite afirmar superioridad científica. No se abrieron particiones reservadas.",
+    "Si la línea base no coincide con fase 05, revisar diferencia de entorno antes de interpretar mejoras."
+  ]
+}

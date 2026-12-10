@@ -1,0 +1,17 @@
+﻿source,variant,images,groups,precision,recall,f1,mask_error_rate,CER,WER
+Sintetico_Espanol_v4,completo,1,1,1.0,1.0,1.0,0.0,0.0,0.0
+Sintetico_Espanol_v4,conf_0.10,1,1,1.0,1.0,1.0,0.0,0.0,0.0
+Sintetico_Espanol_v4,conf_0.40,1,1,1.0,1.0,1.0,0.0,0.0,0.0
+Sintetico_Espanol_v4,conf_0.50,1,1,1.0,1.0,1.0,0.0,0.0,0.0
+Sintetico_Espanol_v4,sin_espacios,1,1,1.0,1.0,1.0,0.0,0.13157894736842105,1.0
+Sintetico_Espanol_v4,sin_fusion,1,1,0.5362903225806451,1.0,0.6981627296587927,0.8646616541353384,0.756578947368421,0.8518518518518519
+Sintetico_Espanol_v4,sin_inclinacion,1,1,1.0,1.0,1.0,0.0,0.0,0.0
+Sintetico_Espanol_v4,sin_tiling,1,1,0.0,0.0,0.0,0.9924812030075187,0.9868421052631579,1.0
+Sintetico_Patrones_v41,completo,1,1,1.0,1.0,1.0,0.0,,
+Sintetico_Patrones_v41,conf_0.10,1,1,1.0,1.0,1.0,0.0,,
+Sintetico_Patrones_v41,conf_0.40,1,1,1.0,1.0,1.0,0.0,,
+Sintetico_Patrones_v41,conf_0.50,1,1,1.0,1.0,1.0,0.0,,
+Sintetico_Patrones_v41,sin_espacios,1,1,1.0,1.0,1.0,0.0,,
+Sintetico_Patrones_v41,sin_fusion,1,1,0.48586118251928023,1.0,0.6539792387543253,1.0582010582010581,,
+Sintetico_Patrones_v41,sin_inclinacion,1,1,1.0,1.0,1.0,0.0,,
+Sintetico_Patrones_v41,sin_tiling,1,1,0.0,0.0,0.0,0.9841269841269841,,

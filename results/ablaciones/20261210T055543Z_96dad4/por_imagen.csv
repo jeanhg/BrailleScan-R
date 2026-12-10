@@ -1,0 +1,17 @@
+﻿id,source,split,group_id,variant,views,seconds,TP,FP,FN,reference_cells,mask_edits,spanish_chars,spanish_edits,spanish_words,spanish_word_edits,model
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,completo,30,9.939968200000294,189,0,0,189,0,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,sin_fusion,30,9.939968200000294,189,200,0,189,200,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,sin_inclinacion,30,9.939968200000294,189,0,0,189,0,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,sin_espacios,30,9.939968200000294,189,0,0,189,0,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,sin_tiling,1,0.39350700000068173,0,6,189,189,186,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,conf_0.10,30,7.0092694999984815,189,0,0,189,0,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,conf_0.40,30,8.499145100002352,189,0,0,189,0,0,0,0,0,desarrollo_v43
+Sintetico_Patrones_v41/images/chart_04_0.jpg,Sintetico_Patrones_v41,val,Sintetico_Patrones_v41/chart_04,conf_0.50,30,8.064250299998093,189,0,0,189,0,0,0,0,0,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,completo,30,8.237559100001818,133,0,0,133,0,152,0,27,0,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,sin_fusion,30,8.237559100001818,133,115,0,133,115,152,115,27,23,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,sin_inclinacion,30,8.237559100001818,133,0,0,133,0,152,0,27,0,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,sin_espacios,30,8.237559100001818,133,0,0,133,0,152,20,27,27,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,sin_tiling,1,0.34960039999714354,0,4,133,133,132,152,150,27,27,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,conf_0.10,30,8.229840199994214,133,0,0,133,0,152,0,27,0,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,conf_0.40,30,7.867610500004957,133,0,0,133,0,152,0,27,0,desarrollo_v43
+Sintetico_Espanol_v4/images/val_000_00.jpg,Sintetico_Espanol_v4,val,Sintetico_Espanol_v4/val_000,conf_0.50,30,8.19997809999768,133,0,0,133,0,152,0,27,0,desarrollo_v43

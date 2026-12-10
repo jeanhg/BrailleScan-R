@@ -1,0 +1,26 @@
+{
+  "id": "Filipino_Grade1_Braille/grade1_dataset_updated/test/images/713-yaman_jpg.rf.626d24ad4e8a6223c86ebe4cb567d227.jpg",
+  "source": "Filipino_Grade1_Braille",
+  "split": "diagnostic",
+  "width": 640,
+  "height": 640,
+  "lines": [
+    [
+      {
+        "box": [
+          0.40415844321250916,
+          0.5070636868476868,
+          0.4733354449272156,
+          0.6354964375495911
+        ],
+        "mask": 50,
+        "confidence": 0.30414339900016785,
+        "view": 0,
+        "alternative_masks": []
+      }
+    ]
+  ],
+  "reference_nonblank": [
+    61
+  ]
+}
